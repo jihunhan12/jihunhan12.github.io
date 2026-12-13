@@ -1,0 +1,86 @@
+---
+layout: page
+---
+{% comment %}
+  Renders _data/people.yml. Page front matter:
+    sections: list of { title, roles }
+    alumni: true  -> people whose end month has passed (no photo, no KAIST email, no bio)
+{% endcomment %}
+{% assign this_month = site.time | date: '%Y-%m' %}
+<div class="post">
+  <article>
+    {% for section in page.sections %}
+      {% assign heading_shown = false %}
+      {% for person in site.data.people %}
+        {% assign start_month = person.start | append: '' | slice: 0, 7 %}
+        {% assign end_month = person.end | append: '' | slice: 0, 7 %}
+        {% assign has_left = false %}
+        {% if end_month != '' and end_month < this_month %}
+          {% assign has_left = true %}
+        {% endif %}
+        {% assign wants_alumni = page.alumni | default: false %}
+        {% if section.roles contains person.role and has_left == wants_alumni %}
+          {% unless heading_shown %}
+            <h2>{{ section.title }}</h2>
+            {% assign heading_shown = true %}
+          {% endunless %}
+          {% capture period %}
+            {%- if start_month != '' -%}
+              {{ start_month | append: '-01' | date: '%b %Y' }} – {% if end_month != '' %}{{ end_month | append: '-01' | date: '%b %Y' }}{% else %}Present{% endif %}
+            {%- endif -%}
+          {% endcapture %}
+          {% capture affiliation %}
+            {%- if person.department -%}{{ person.department }}{%- endif -%}
+            {%- if person.school -%}{%- if person.department -%}, {% endif -%}{{ person.school }}{%- endif -%}
+            {%- assign entry_year = person.entry_year | append: "" -%}
+            {%- if entry_year != "" %} (entered {{ entry_year }}){%- endif -%}
+          {% endcapture %}
+          <hr>
+          {% if wants_alumni %}
+            <p>
+              <strong>{{ person.name }}</strong>{% if person.title %}, {{ person.title }}{% endif %}
+              {% if affiliation != "" %}<br>{{ affiliation }}{% endif %}
+              {% if period != '' %}<br>{{ period }}{% endif %}
+              {% if person.now %}<br>Now: {{ person.now }}{% endif %}
+              {% if person.alumni_email %}<br>E-mail: {{ person.alumni_email }}{% endif %}
+            </p>
+          {% else %}
+            <div class="profile float-right">
+              {% if person.photo %}
+                {% assign photo_path = person.photo | prepend: 'assets/img/labmember/' %}
+                {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3 }}px, (min-width: 576px) 30vw, 95vw{% endcapture %}
+                {% include figure.liquid loading="eager" path=photo_path class="img-fluid z-depth-1 rounded" sizes=sizes alt=person.name %}
+              {% endif %}
+              <div class="more-info">
+                {% if person.email %}E-mail: {{ person.email }} <br>{% endif %}
+                {% if person.phone %}Phone: {{ person.phone }} <br>{% endif %}
+                {% if person.office %}Location: {{ person.office }} <br>{% endif %}
+              </div>
+            </div>
+            <div class="clearfix">
+              <h4><strong>{{ person.name }}</strong>{% if person.title %}, {{ person.title }}{% endif %}</h4>
+              {% if affiliation != "" or period != "" %}
+                <p>
+                  {% if affiliation != "" %}{{ affiliation }}<br>{% endif %}
+                  {{ period }}
+                </p>
+              {% endif %}
+              {% if person.education %}
+                <h4>Education</h4>
+                <ul>
+                  {% for degree in person.education %}
+                    <li>{{ degree }}</li>
+                  {% endfor %}
+                </ul>
+              {% endif %}
+              {% if person.bio %}
+                <h4>Biography</h4>
+                {{ person.bio | markdownify }}
+              {% endif %}
+            </div>
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+    {% endfor %}
+  </article>
+</div>

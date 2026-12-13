@@ -1,0 +1,52 @@
+# 구성원 목록. Students / Staff / Alumni 페이지가 모두 이 파일을 읽습니다.
+#
+# role  : phd | master | undergraduate | postdoc | researcher | admin
+# start : 시작한 달 "YYYY-MM"
+# end   : 마지막 달 "YYYY-MM". 비워 두면 현재 구성원.
+#         이 달이 지나면 다음 빌드부터 Alumni로 이동하고 사진, 이메일, 소개 글은 표시되지 않음.
+#         (admin은 Alumni에 올리지 않고 목록에서만 빠짐)
+# school, department : 소속 학교와 학과 (영문)
+# entry_year : 학번 (학부생만). 입학 연도만 "YYYY". 전체 학번은 적지 않음
+# education  : 이전 학력 (대학원생). 한 줄에 하나씩, 예:
+#   education:
+#     - M.S. in Mechanical Engineering, KAIST (2025 - 2027)
+# now   : 졸업 후 소속 (대학원생, 박사후연구원, 연구원)
+# alumni_email : 졸업 후 이메일. 본인이 공개에 동의한 경우에만 적음.
+#
+# 이 저장소는 공개입니다. 나간 사람은 email과 photo 줄, 사진 파일도 함께 지워 주세요.
+
+- name: Seohee Lee (이서희)
+  role: undergraduate
+  title: Undergraduate Researcher
+  school: KAIST
+  department: Mechanical Engineering
+  entry_year: "2022"
+  start: "2026-09"
+  end: ""
+  photo: Seohee_Lee.jpg
+  email: seoheelee@kaist.ac.kr
+  bio: >-
+    Seohee Lee is an undergraduate student in the Department of Mechanical Engineering at KAIST. His current research focuses on scaled autonomous racing platforms, building a 1/10-scale F1TENTH vehicle. He is particularly interested in hardware–software integration for real autonomous vehicles and in LiDAR-based autonomy and cooperative driving control.
+
+- name: Minjun Kim (김민준)
+  role: undergraduate
+  title: Undergraduate Researcher
+  school: KAIST
+  department: Mechanical Engineering
+  entry_year: "2022"
+  start: "2026-09"
+  end: ""
+  photo: Minjun_Kim.JPG
+  email: flyingelephant@kaist.ac.kr
+  bio: >-
+    Minjun Kim is an undergraduate student in the Department of Mechanical Engineering at KAIST. His current research focuses on the design and assembly of scaled autonomous racing platforms, contributing to the development of a 1/10-scale F1TENTH vehicle. He is particularly interested in sensor and hardware integration for autonomous driving systems.
+
+- name: Hee Nam Koo (구희남)
+  role: admin
+  title: 연구행정 담당 선생님
+  start: ""
+  end: ""
+  photo: Hee_Nam_Koo.JPG
+  email: hnkoo77@kaist.ac.kr
+  phone: 042-350-1541
+  office: N27 7117
