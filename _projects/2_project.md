@@ -1,10 +1,10 @@
 ---
 layout: page
 title: "CAV Eco-Driving: Data to Deployment"
-description: Oct, 2018 - June, 2026, Sponsored by DOE (@ANL)
+start: "2018-10"
+end: "2026-05"
+sponsor: DOE (@ANL)
 img: assets/img/project_img_2.png
-importance: 1
-category: completed
 related_publications: false
 ---
 

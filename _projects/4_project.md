@@ -1,10 +1,10 @@
 ---
 layout: page
 title: "Analytical Eco-Driving Control"
-description: May, 2016 - Sep, 2017, Sponsored by IFPEN (@IFPEN)
+start: "2016-05"
+end: "2017-09"
+sponsor: IFPEN (@IFPEN)
 img: assets/img/project_img_4.png
-importance: 1
-category: completed
 related_publications: false
 ---
 

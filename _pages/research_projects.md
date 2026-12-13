@@ -4,61 +4,32 @@ title: Projects
 permalink: /research/projects/
 description: Ongoing and Completed Research Projects
 nav: false
-display_categories: [ongoing, completed]
-horizontal: false
 ---
- 
-<!-- pages/projects.md -->
+
+{% comment %}
+  Each file in _projects/ is one project. A project is listed under Ongoing until
+  its `end` month ("YYYY-MM") has passed, then under Completed. Newest start first.
+{% endcomment %}
+{% assign this_month = site.time | date: '%Y-%m' %}
+{% assign sorted_projects = site.projects | sort: "start" | reverse %}
+{% assign groups = "ongoing,completed" | split: "," %}
+
 <div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category | capitalize}}</h2>
+  {% for group in groups %}
+  <a id="{{ group }}" href=".#{{ group }}">
+    <h2 class="category">{{ group | capitalize }}</h2>
   </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
   <div class="row row-cols-1 row-cols-md-3">
     {% for project in sorted_projects %}
-      {% include projects.liquid %}
+      {% assign end_month = project.end | append: '' | slice: 0, 7 %}
+      {% assign status = "ongoing" %}
+      {% if end_month != '' and end_month < this_month %}
+        {% assign status = "completed" %}
+      {% endif %}
+      {% if status == group %}
+        {% include projects.liquid %}
+      {% endif %}
     {% endfor %}
   </div>
-  {% endif %}
   {% endfor %}
-
-{% else %}
-
-<!-- Display projects without categories -->
-
-{% assign sorted_projects = site.projects | sort: "importance" %}
-
-  <!-- Generate cards for each project -->
-
-{% if page.horizontal %}
-
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
 </div>

@@ -1,0 +1,9 @@
+{%- comment -%} Period and sponsor line of a project, from its start, end and sponsor fields {%- endcomment -%}
+{%- assign p_start = include.project.start | append: '' | slice: 0, 7 -%}
+{%- assign p_end = include.project.end | append: '' | slice: 0, 7 -%}
+{%- if p_start != '' -%}
+  {{ p_start | append: '-01' | date: '%b %Y' }} – {% if p_end != '' %}{{ p_end | append: '-01' | date: '%b %Y' }}{% else %}Present{% endif %}
+{%- endif -%}
+{%- if include.project.sponsor -%}
+  {%- if p_start != '' -%}, {% endif -%}Sponsored by {{ include.project.sponsor }}
+{%- endif -%}

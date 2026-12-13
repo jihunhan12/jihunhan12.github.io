@@ -1,10 +1,10 @@
 ---
 layout: page
 title: "Fuel-Optimal Cooperative Merging"
-description: Oct, 2017 - Sep, 2018, Sponsored by DOE (@ORNL)
+start: "2017-10"
+end: "2018-09"
+sponsor: DOE (@ORNL)
 img: assets/img/project_img_3.png
-importance: 1
-category: completed
 related_publications: false
 ---
 
