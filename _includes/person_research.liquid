@@ -1,0 +1,11 @@
+{% if include.person.research %}
+  <p class="mb-1"><strong>{% if include.person.role == 'undergraduate' %}Undergraduate Research{% else %}Research{% endif %}</strong></p>
+  <ul>
+    {% for item in include.person.research %}
+      <li>
+        <strong>{% include month_range.liquid start=item.start end=item.end %}:</strong>
+        {{ item.topic }}{% if item.type %} ({{ item.type }}){% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{% endif %}

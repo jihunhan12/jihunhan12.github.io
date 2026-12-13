@@ -1,12 +1,14 @@
 # 구성원 목록. Students / Staff / Alumni 페이지가 모두 이 파일을 읽습니다.
 #
 # role  : phd | master | undergraduate | postdoc | researcher | admin
-# start : 시작한 달 "YYYY-MM"
-# end   : 마지막 달 "YYYY-MM". 비워 두면 현재 구성원.
-#         이 달이 지나면 다음 빌드부터 Alumni로 이동하고 사진, 이메일, 소개 글은 표시되지 않음.
+# start : 랩에 들어온 달 "YYYY-MM" (학부생은 화면에 표시되지 않고 research의 기간이 표시됨)
+# end   : 랩을 떠난 달 "YYYY-MM". 비워 두면 현재 구성원.
+#         이 달이 지나면 다음 빌드부터 Alumni로 이동하고 사진, 이메일, 키워드는 표시되지 않음.
 #         (admin은 Alumni에 올리지 않고 목록에서만 빠짐)
 # school, department : 소속 학교와 학과 (영문)
 # entry_year : 학번 (학부생만). 입학 연도만 "YYYY". 전체 학번은 적지 않음
+# keywords   : 연구 관심 (Research Interests) 키워드 3개까지. 이미 쓰인 키워드를 먼저 사용
+# research   : 연구 목록. 최신 것을 위에. end를 비우면 "Present". URP이면 type: URP
 # education  : 이전 학력 (대학원생). 한 줄에 하나씩, 예:
 #   education:
 #     - M.S. in Mechanical Engineering, KAIST (2025 - 2027)
@@ -25,8 +27,14 @@
   end: ""
   photo: Seohee_Lee.jpg
   email: seoheelee@kaist.ac.kr
-  bio: >-
-    Seohee Lee is an undergraduate student in the Department of Mechanical Engineering at KAIST. His current research focuses on scaled autonomous racing platforms, building a 1/10-scale F1TENTH vehicle. He is particularly interested in hardware–software integration for real autonomous vehicles and in LiDAR-based autonomy and cooperative driving control.
+  keywords: [Autonomous Racing, Robot Learning, LiDAR-Based Autonomy]
+  research:
+    - start: "2026-12"
+      end: ""
+      topic: Learning-based driving policies for two-car autonomous racing
+    - start: "2026-09"
+      end: "2026-12"
+      topic: Led the building of two 1/10-scale F1TENTH vehicles and developed a simulation pipeline
 
 - name: Minjun Kim (김민준)
   role: undergraduate
@@ -38,8 +46,14 @@
   end: ""
   photo: Minjun_Kim.JPG
   email: flyingelephant@kaist.ac.kr
-  bio: >-
-    Minjun Kim is an undergraduate student in the Department of Mechanical Engineering at KAIST. His current research focuses on the design and assembly of scaled autonomous racing platforms, contributing to the development of a 1/10-scale F1TENTH vehicle. He is particularly interested in sensor and hardware integration for autonomous driving systems.
+  keywords: [Connected and Automated Vehicles, Autonomous Driving Stack, Sensor Integration]
+  research:
+    - start: "2026-12"
+      end: ""
+      topic: Control of connected and automated vehicles for reducing traffic congestion
+    - start: "2026-09"
+      end: "2026-12"
+      topic: Co-built two 1/10-scale F1TENTH vehicles and implemented autonomous driving stack functions
 
 - name: Hee Nam Koo (구희남)
   role: admin

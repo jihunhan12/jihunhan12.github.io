@@ -1,0 +1,14 @@
+{%- comment -%} "Sep 2026 – Dec 2026", "Dec 2026 – Present" or "From Jan 2027", from include.start and include.end ("YYYY-MM") {%- endcomment -%}
+{%- assign r_start = include.start | append: '' | slice: 0, 7 -%}
+{%- assign r_end = include.end | append: '' | slice: 0, 7 -%}
+{%- assign r_now = site.time | date: '%Y-%m' -%}
+{%- if r_start != '' -%}
+  {%- assign r_start_text = r_start | append: '-01' | date: '%b %Y' -%}
+  {%- if r_end != '' -%}
+    {{ r_start_text }} – {{ r_end | append: '-01' | date: '%b %Y' }}
+  {%- elsif r_start > r_now -%}
+    From {{ r_start_text }}
+  {%- else -%}
+    {{ r_start_text }} – Present
+  {%- endif -%}
+{%- endif -%}

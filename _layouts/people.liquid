@@ -4,46 +4,37 @@ layout: page
 {% comment %}
   Renders _data/people.yml. Page front matter:
     sections: list of { title, roles }
-    alumni: true  -> people whose end month has passed (no photo, no KAIST email, no bio)
+    alumni: true  -> people whose end month has passed (no photo, KAIST email, keywords or entry year)
 {% endcomment %}
 {% assign this_month = site.time | date: '%Y-%m' %}
+{% assign wants_alumni = page.alumni | default: false %}
 <div class="post">
   <article>
     {% for section in page.sections %}
       {% assign heading_shown = false %}
       {% for person in site.data.people %}
-        {% assign start_month = person.start | append: '' | slice: 0, 7 %}
         {% assign end_month = person.end | append: '' | slice: 0, 7 %}
         {% assign has_left = false %}
         {% if end_month != '' and end_month < this_month %}
           {% assign has_left = true %}
         {% endif %}
-        {% assign wants_alumni = page.alumni | default: false %}
         {% if section.roles contains person.role and has_left == wants_alumni %}
           {% unless heading_shown %}
             <h2>{{ section.title }}</h2>
             {% assign heading_shown = true %}
           {% endunless %}
-          {% capture period %}
-            {%- if start_month != '' -%}
-              {{ start_month | append: '-01' | date: '%b %Y' }} – {% if end_month != '' %}{{ end_month | append: '-01' | date: '%b %Y' }}{% else %}Present{% endif %}
-            {%- endif -%}
-          {% endcapture %}
-          {% capture affiliation %}
-            {%- if person.department -%}{{ person.department }}{%- endif -%}
-            {%- if person.school -%}{%- if person.department -%}, {% endif -%}{{ person.school }}{%- endif -%}
-            {%- assign entry_year = person.entry_year | append: "" -%}
-            {%- if entry_year != "" %} (entered {{ entry_year }}){%- endif -%}
-          {% endcapture %}
+          {% capture period %}{% include month_range.liquid start=person.start end=person.end %}{% endcapture %}
+          {% assign period = period | strip %}
+          {% assign entry_year = person.entry_year | append: '' %}
           <hr>
           {% if wants_alumni %}
-            <p>
-              <strong>{{ person.name }}</strong>{% if person.title %}, {{ person.title }}{% endif %}
-              {% if affiliation != "" %}<br>{{ affiliation }}{% endif %}
-              {% if period != '' %}<br>{{ period }}{% endif %}
+            <p class="mb-2">
+              <strong>{{ person.name }}</strong>{% if person.title %}, {{ person.title }}{% endif %}{% if period != '' %} ({{ period }}){% endif %}
+              {% if person.department %}<br>{{ person.department }}, {{ person.school }}{% endif %}
               {% if person.now %}<br>Now: {{ person.now }}{% endif %}
               {% if person.alumni_email %}<br>E-mail: {{ person.alumni_email }}{% endif %}
             </p>
+            {% include person_research.liquid person=person %}
           {% else %}
             <div class="profile float-right">
               {% if person.photo %}
@@ -58,24 +49,26 @@ layout: page
               </div>
             </div>
             <div class="clearfix">
-              <h4><strong>{{ person.name }}</strong>{% if person.title %}, {{ person.title }}{% endif %}</h4>
-              {% if affiliation != "" or period != "" %}
+              <h4><strong>{{ person.name }}</strong>{% if person.title %}, {{ person.title }}{% endif %}{% if period != '' and person.role != 'undergraduate' %} ({{ period }}){% endif %}</h4>
+              {% if person.department %}
+                <p class="mb-2">{% if person.role == 'undergraduate' %}B.S. Student in {% endif %}{{ person.department }}, {{ person.school }}{% if entry_year != '' %} (entered {{ entry_year }}){% endif %}</p>
+              {% endif %}
+              {% if person.keywords %}
+                <p class="mb-1"><strong>Research Interests</strong></p>
                 <p>
-                  {% if affiliation != "" %}{{ affiliation }}<br>{% endif %}
-                  {{ period }}
+                  {% for keyword in person.keywords %}
+                    <span style="display: inline-block; margin: 0 0.25rem 0.35rem 0; padding: 0.1rem 0.6rem; border: 1px solid var(--global-theme-color); border-radius: 1rem; color: var(--global-theme-color); font-size: 0.8rem;">{{ keyword }}</span>
+                  {% endfor %}
                 </p>
               {% endif %}
+              {% include person_research.liquid person=person %}
               {% if person.education %}
-                <h4>Education</h4>
+                <p class="mb-1"><strong>Education</strong></p>
                 <ul>
                   {% for degree in person.education %}
                     <li>{{ degree }}</li>
                   {% endfor %}
                 </ul>
-              {% endif %}
-              {% if person.bio %}
-                <h4>Biography</h4>
-                {{ person.bio | markdownify }}
               {% endif %}
             </div>
           {% endif %}
