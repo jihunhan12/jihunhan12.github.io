@@ -4,8 +4,9 @@ title: "Fuel-Optimal Cooperative Merging"
 start: "2017-10"
 end: "2018-09"
 sponsor: DOE (@ORNL)
-img: assets/img/project_img_3.png
+img: assets/img/project_img_3.jpg
 related_publications: false
+seo_description: "Coordination control for cooperative highway merging of automated vehicles in mixed traffic"
 ---
 
 Merging onto a highway requires cooperation among vehicles in the merge area, since no single vehicle can resolve the conflict alone and each one's decision constrains the others. This work addressed that problem through the coordination control that determines the order and the speed profiles, together with an assessment of what such control delivers once automated vehicles make up only part of real traffic.

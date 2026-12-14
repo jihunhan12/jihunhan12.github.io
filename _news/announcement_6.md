@@ -1,5 +1,6 @@
 ---
 layout: post
+title: "KSME 2026 Annual Conference"
 date: 2026-11-11 09:00:00-0400
 inline: true
 related_posts: false

@@ -1,0 +1,59 @@
+<!-- Schema.org: lab, department, university and professor -->
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ResearchOrganization",
+        "@id": "{{ site.url }}/#lab",
+        "name": "CUVIC Lab",
+        "alternateName": [
+          "KAIST CUVIC Lab",
+          "CUVIC 연구실",
+          "Cooperative User-centric Vehicle-infrastructure Intelligence and Control",
+          "사람 중심 협력형 차량-인프라 지능 및 제어"
+        ],
+        "url": "{{ site.url }}/",
+        "image": "{{ site.og_image }}",
+        "description": {{ site.description | strip | jsonify }},
+        "email": "{{ site.data.socials.email }}",
+        "knowsAbout": [
+          "Connected and Automated Vehicles",
+          "Vehicle Dynamics and Control",
+          "Human-Vehicle Interaction",
+          "Infrastructure Intelligence",
+          "Network-Level Traffic and Mobility Control",
+          "Intelligent Transportation Systems"
+        ],
+        "parentOrganization": { "@id": "{{ site.url }}/#department" },
+        "member": { "@id": "{{ site.url }}/#professor" }
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "@id": "{{ site.url }}/#kaist",
+        "name": "KAIST",
+        "alternateName": ["Korea Advanced Institute of Science and Technology", "한국과학기술원"],
+        "url": "https://www.kaist.ac.kr/"
+      },
+      {
+        "@type": "Organization",
+        "@id": "{{ site.url }}/#department",
+        "name": "Department of Mechanical Engineering, KAIST",
+        "alternateName": "KAIST 기계공학과",
+        "parentOrganization": { "@id": "{{ site.url }}/#kaist" }
+      },
+      {
+        "@type": "Person",
+        "@id": "{{ site.url }}/#professor",
+        "name": "Jihun Han",
+        "alternateName": "한지훈",
+        "jobTitle": "Associate Professor",
+        "url": "{{ site.url }}/people/professor/",
+        "email": "{{ site.data.socials.email }}",
+        "worksFor": { "@id": "{{ site.url }}/#department" },
+        "affiliation": { "@id": "{{ site.url }}/#lab" },
+        "sameAs": ["https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}"]
+      }
+    ]
+  }
+</script>

@@ -8,7 +8,7 @@ middle_name:
 last_name: Han
 contact_note: >  
 description: >  # the ">" symbol means to ignore newlines until "footer_text:"
-  KAIST CUVIC Lab (PI: Prof. Jihun Han) studies cooperative user-centric vehicle-infrastructure intelligence and control for safe, user-centric, and efficient mobility.
+  CUVIC Lab in the Department of Mechanical Engineering at KAIST, led by Prof. Jihun Han, studies intelligence and control for connected and automated vehicles, human-vehicle interaction, and intelligent transportation systems.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -67,9 +67,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: https://cuvic.kaist.ac.kr/assets/img/cuvic_pic.jpg # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification

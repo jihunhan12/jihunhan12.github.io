@@ -1,6 +1,8 @@
 
 #### **Jihun Han (한지훈)**, Ph.D.
 
+Associate Professor, Department of Mechanical Engineering, KAIST
+
 #### Education
 
 <ul>    
@@ -21,9 +23,12 @@
 
 #### Experience
 <ul>
-    <li>RD2-4 Research Engineer, ANL, US (10/2018 - 05/2026) </li>
-    <li>Postdoctoral Research Associate, ORNL, US (10/2017 - 09/2018) </li>
-    <li>Postdoctoral Research Associate, IFPEN, France (05/2016 - 09/2017) </li>
+    <li>Associate Professor, Department of Mechanical Engineering, KAIST (07/2026 - Present) </li>
+    <li>Principal Research Engineer (RD4), Argonne National Laboratory, US (06/2024 - 05/2026) </li>
+    <li>Research Engineer (RD3), Argonne National Laboratory, US (06/2021 - 05/2024) </li>
+    <li>Associate Research Engineer (RD2), Argonne National Laboratory, US (10/2018 - 05/2021) </li>
+    <li>Postdoctoral Research Associate, Oak Ridge National Laboratory, US (10/2017 - 09/2018) </li>
+    <li>Postdoctoral Research Associate, IFP Energies nouvelles (IFPEN), France (05/2016 - 09/2017) </li>
     <li>Postdoctoral Research Associate, KAIST (03/2016 - 04/2016) </li>
 </ul>
 

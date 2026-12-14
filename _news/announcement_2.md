@@ -1,5 +1,6 @@
 ---
 layout: post
+title: "AMEC Summer Workshop in Busan"
 date: 2026-07-06 09:00:00-0400
 inline: true
 related_posts: false

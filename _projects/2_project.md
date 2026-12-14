@@ -4,8 +4,9 @@ title: "CAV Eco-Driving: Data to Deployment"
 start: "2018-10"
 end: "2026-05"
 sponsor: DOE (@ANL)
-img: assets/img/project_img_2.png
+img: assets/img/project_img_2.jpg
 related_publications: false
+seo_description: "Energy-efficient driving of connected and automated vehicles, from traffic data and simulation to on-road validation"
 ---
 
 The tasks below are selected topics from a much larger body of work carried out under DOE-funded projects at Argonne National Laboratory, including SMART Mobility 1 and 2, TCF, CDA, and ENACTED. Together they cover everything required for connected and automated vehicles (CAVs) to improve energy efficiency, from the state of today's traffic to a demonstration on a real vehicle. The first part is understanding the road as it is today and reproducing it accurately in simulation. The second is advanced control: speed planning that uses V2X information, coordination with surrounding vehicles, operation across multiple lanes, and strategies adapted to the powertrain, whether combustion or electric with regenerative braking. The third is experimental proof: vehicle platforms, X-in-the-loop testing, and on-road validation. The fourth is system-level evaluation, judging what such control does to an entire corridor of mixed traffic.

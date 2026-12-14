@@ -1,5 +1,6 @@
 ---
 layout: post
+title: "Lecture in the Freshman Seminar"
 date: 2026-12-02 09:00:00-0400
 inline: true
 related_posts: false

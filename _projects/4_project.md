@@ -4,8 +4,9 @@ title: "Analytical Eco-Driving Control"
 start: "2016-05"
 end: "2017-09"
 sponsor: IFPEN (@IFPEN)
-img: assets/img/project_img_4.png
+img: assets/img/project_img_4.jpg
 related_publications: false
+seo_description: "Analytical solutions for energy-efficient driving and real-time eco-driving algorithms"
 ---
 
 The central question here was how much energy a vehicle can save through control alone, with no change to its hardware. This project aimed to derive analytical insights into energy-efficient driving that reveal the mechanism behind each saving, rather than a number reported by a numerical solver. Algorithms were then developed from those insights for real-time use on a vehicle.

@@ -22,7 +22,11 @@ announcements:
 
 > Welcome to the CUVIC Lab! 
 
+The CUVIC Lab is a research group in the Department of Mechanical Engineering at KAIST, led by Prof. Jihun Han.
+
 The CUVIC Lab focuses on coordinating users, vehicles, and infrastructure through cooperative intelligence and control to achieve safe, user-centric, and efficient mobility. We view connected and automated vehicles (CAVs) as sensors and actuators in future mobility systems, enabled by seamless user-vehicle-infrastructure interactions. These systems improve both individual performance and overall network-level traffic efficiency, even in mixed traffic. We address scalable control problems from powertrain and vehicle levels to network-level systems, leveraging optimal control, optimization, and AI- and learning-based methods. We validate these control concepts through X-in-the-loop (XIL) testing, integrating real and virtual elements, as well as public road testing.
+
+CUVIC 연구실은 KAIST 기계공학과 한지훈 교수가 이끄는 연구실입니다. 사용자, 차량, 인프라가 서로 협력하는 지능 및 제어 기술로 안전하고 효율적인 사람 중심 모빌리티를 연구합니다. 커넥티드 자율주행차(CAV)를 중심으로 파워트레인과 차량 제어부터 교통 네트워크 제어까지 다루며, 최적제어와 최적화, AI 및 학습 기반 방법을 활용합니다. 개발한 기술은 X-in-the-loop(XIL) 시험과 실제 도로 시험으로 검증합니다.
 
 ---
 ### Research Interest

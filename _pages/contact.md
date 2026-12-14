@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /contact/
-title: Contact
+title: Join Us
 description: Join Us and Ask Us
 nav: true
 nav_order: 9
@@ -9,7 +9,18 @@ nav_order: 9
 
 > Start your journey with CUVIC!
 
-{% include figure.liquid loading="eager" path="assets/img/prospective_1.png" class="img-fluid rounded z-depth-1" zoomable=true %}
+{% include figure.liquid loading="eager" path="assets/img/prospective_1.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+
+### 한국어 안내
+
+CUVIC 연구실에 관심 있는 학부생, 대학원생, 방문 연구원의 연락을 환영합니다. 이론과 알고리즘부터 실제 구현까지 폭넓게 다루며, 직접 만들고 실험하는 것을 좋아하는 학생도 환영합니다.
+
+- **먼저 이야기해 보고 싶다면:** 자기소개, 현재 공부하는 내용, 관심을 갖게 된 이유를 몇 문장으로 적어 메일을 보내주세요. 서류는 필요 없습니다.
+- **지원하기로 결정했다면:** 이력서(CV), 성적증명서, 1~2쪽 분량의 연구 관심 소개서를 보내주세요. 소개서에는 탐구하고 싶은 주제와 연구실 연구와의 관련성을 적어주세요.
+
+메일은 [jihun.han@kaist.ac.kr](mailto:jihun.han@kaist.ac.kr)로 보내주시고, 제목은 아래 영어 안내에 있는 형식을 사용해 주세요. 연락하기 전에 [연구 분야](/research/)와 최근 [논문](/publications/)을 먼저 살펴보면 더 알찬 대화를 나눌 수 있습니다.
+
+---
 
 ### Information for Prospective Students
 
