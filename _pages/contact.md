@@ -76,7 +76,11 @@ CUVIC 연구실에 관심 있는 학부생, 대학원생, 방문 연구원의 �
 ---
 ### Collaborations and Other Inquiries
 
-For research collaborations, seminars and talk invitations, or any other lab-related matters, please contact Prof. Jihun Han at [jihun.han@kaist.ac.kr](mailto:jihun.han@kaist.ac.kr) using one of the following email subject line:
+We welcome joint research with industry, research institutes, public agencies, and universities, from sponsored projects to joint proposals. We are especially interested in control and AI methods that connect people, vehicles, and infrastructure in the real world.
 
-- `General Inquiry - [Topic]`
-- `일반 문의 - [문의 주제]`
+Please email Prof. Jihun Han at [jihun.han@kaist.ac.kr](mailto:jihun.han@kaist.ac.kr) with one of these subject lines:
+
+- **Research collaboration:** `Collaboration Inquiry - [Organization] - [Topic]` or `협력 문의 - [기관명] - [주제]`
+- **Seminars, talks, and other questions:** `General Inquiry - [Topic]` or `일반 문의 - [문의 주제]`
+
+기업, 연구기관, 공공기관, 대학과의 공동연구와 산학협력을 환영합니다. 사람, 차량, 인프라를 연결하는 제어와 AI 기술을 실제 환경에 적용하는 연구에 특히 관심이 있습니다. 공동연구와 산학협력은 "협력 문의", 세미나와 강연 초청, 그 밖의 질문은 "일반 문의"로 제목을 적어 [jihun.han@kaist.ac.kr](mailto:jihun.han@kaist.ac.kr)에 보내주세요.
