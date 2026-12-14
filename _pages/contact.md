@@ -41,10 +41,34 @@ Please contact Prof. Jihun Han at [jihun.han@kaist.ac.kr](mailto:jihun.han@kaist
 
 Either way, looking through the [research areas](/research/) and recent [publications](/publications/) first will make the conversation more productive.
 
+#### 3. Undergraduate research
+
+- **KAIST students:** Join through Individual Study (개별연구) or the Undergraduate Research Participation Program (URP).
+- **Students from other universities:** Join as research interns. Remote participation is possible, depending on the topic. The first internship is an unpaid, mentored learning experience; support for continued participation is discussed individually.
+- **Students on leave:** Students on leave from KAIST or other universities may join as interns, but these internships are unpaid, including after the first one.
+
+To apply, send the documents listed in "2. Ready to apply." The same expectations apply to everyone:
+
+- **Course load:** If you are taking courses, plan them so that you have enough time to focus on research.
+- **Duration:** The winter break is short, so students who join for the first time in winter are expected to continue through the spring semester.
+- **Research:** Each student works on an individual topic and reports progress regularly.
+
+#### 4. Useful links
+
+- **Housing:** Interns from other universities cannot apply for KAIST housing themselves; the lab applies for them. Rooms are not guaranteed, so please contact us early. [KAIST Dormitory](https://kds.kaist.ac.kr/main.do?lang=ko)
+- **Graduate admission:** [Mechanical Engineering](https://me.kaist.ac.kr/entrance/entrance_020100.html) · [KAIST Admissions](https://admission.kaist.ac.kr/graduate/)
+- **International students:** [Graduate admission](https://admission.kaist.ac.kr/intl-graduate/) · [Visiting Student Researcher program](https://io.kaist.ac.kr/vsr.do)
+
 CUVIC 연구실에 관심 있는 학부생, 대학원생, 방문 연구원의 연락을 환영합니다. 이론과 알고리즘부터 실제 구현까지 폭넓게 다루며, 직접 만들고 실험하는 것을 좋아하는 학생도 환영합니다.
 
 - **먼저 이야기해 보고 싶다면:** 자기소개, 현재 공부하는 내용, 관심을 갖게 된 이유를 몇 문장으로 적어 메일을 보내주세요. 서류는 필요 없습니다.
 - **지원하기로 결정했다면:** 이력서(CV), 성적증명서, 1~2쪽 분량의 연구 관심 소개서를 보내주세요. 소개서에는 연구해 보고 싶은 주제와 그 주제가 연구실의 연구와 어떻게 연결되는지 적어주세요.
+- **학부생 연구 참여:** KAIST 학생은 개별연구나 URP로, 타 대학 학생은 인턴으로 참여할 수 있습니다. 타 대학 학생은 주제에 따라 원격으로도 참여할 수 있습니다. 첫 인턴은 연구를 배우는 과정으로 급여가 없으며, 이후 계속 참여할 때의 지원은 개별적으로 상의합니다. 휴학생도 인턴으로 참여할 수 있지만, 첫 인턴 이후에도 급여가 없습니다. 지원할 때는 위의 서류(이력서, 성적증명서, 연구 관심 소개서)를 보내주세요.
+  - 수업을 듣는 학기에는 연구에 집중할 수 있도록 수강 과목을 조절해 주세요.
+  - 겨울방학은 짧으므로, 겨울에 처음 시작하는 학생은 봄학기까지 참여하는 것을 전제로 합니다.
+  - 학생마다 개별 연구 주제를 맡고, 진행 상황을 정기적으로 보고합니다.
+- **기숙사:** 타 대학 인턴은 직접 신청할 수 없어 연구실에서 신청합니다. 배정은 보장되지 않으니 일찍 연락해 주세요. [KAIST 생활관](https://kds.kaist.ac.kr/main.do?lang=ko)
+- **대학원 입학:** 일정과 학생 구분(국비, KAIST장학생 등)은 공식 페이지를 확인해 주세요. [기계공학과](https://me.kaist.ac.kr/entrance/entrance_020100.html) · [KAIST 입학처](https://admission.kaist.ac.kr/graduate/)
 
 메일은 [jihun.han@kaist.ac.kr](mailto:jihun.han@kaist.ac.kr)로 보내주시고, 제목은 위에 있는 형식을 사용해 주세요. 연락하기 전에 [연구 분야](/research/)와 최근 [논문](/publications/)을 살펴보시면 관심 주제를 더 구체적으로 이야기할 수 있습니다.
 
