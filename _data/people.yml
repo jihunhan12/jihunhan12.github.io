@@ -8,7 +8,8 @@
 # school, department : 소속 학교와 학과 (영문)
 # entry_year : 학번 (학부생만). 입학 연도만 "YYYY". 전체 학번은 적지 않음
 # keywords   : 연구 관심 (Research Interests) 키워드 3개까지. 이미 쓰인 키워드를 먼저 사용
-# research   : 연구 목록. 최신 것을 위에. end를 비우면 "Present". URP이면 type: URP
+# research   : 연구 목록. 최신 것을 위에. end를 비우면 "Present".
+#              type: Individual Study | URP | Internship (팀이면 "URP, with 이름")
 # education  : 이전 학력 (대학원생). 한 줄에 하나씩, 예:
 #   education:
 #     - M.S. in Mechanical Engineering, KAIST (2025 - 2027)
@@ -32,9 +33,11 @@
     - start: "2026-12"
       end: ""
       topic: Learning-based driving policies for two-car autonomous racing
+      type: Individual Study
     - start: "2026-09"
       end: "2026-12"
       topic: Led the building of two 1/10-scale F1TENTH vehicles and developed a simulation pipeline
+      type: Individual Study
 
 - name: Minjun Kim (김민준)
   role: undergraduate
@@ -51,9 +54,11 @@
     - start: "2026-12"
       end: ""
       topic: Control of connected and automated vehicles for reducing traffic congestion
+      type: Individual Study
     - start: "2026-09"
       end: "2026-12"
       topic: Co-built two 1/10-scale F1TENTH vehicles and implemented autonomous driving stack functions
+      type: Individual Study
 
 - name: Juyeong Park (박주영)
   role: undergraduate
@@ -70,6 +75,7 @@
     - start: "2026-12"
       end: ""
       topic: Data-driven tire modeling for 1/10-scale vehicles
+      type: Individual Study
 
 - name: Seungjae Bang (방승재)
   role: undergraduate
@@ -86,6 +92,40 @@
     - start: "2026-12"
       end: ""
       topic: Learning-based energy-efficient driving for 1/10-scale vehicles
+      type: Individual Study
+
+- name: Jiyun Jeon (전지윤)
+  role: undergraduate
+  title: Undergraduate Researcher
+  school: KAIST
+  department: Mechanical Engineering
+  entry_year: "2023"
+  start: "2026-12"
+  end: ""
+  photo: Jiyun_Jeon.jpg
+  email: delta0418@kaist.ac.kr
+  keywords: [Mixed Reality, Teleoperated Driving, Human Driver Behavior]
+  research:
+    - start: "2026-12"
+      end: ""
+      topic: Mixed-reality teleoperated driving with 1/10-scale vehicles
+      type: URP, with Minki Son
+
+- name: Minki Son (손민기)
+  role: undergraduate
+  title: Undergraduate Researcher
+  school: KAIST
+  department: Mechanical Engineering
+  entry_year: "2025"
+  start: "2026-12"
+  end: ""
+  email: fomalhaut@kaist.ac.kr
+  keywords: [Localization, Path Tracking Control, Sensor Integration]
+  research:
+    - start: "2026-12"
+      end: ""
+      topic: Path-tracking control of an autonomous lead vehicle on a 1/10-scale track
+      type: URP, with Jiyun Jeon
 
 - name: Hee Nam Koo (구희남)
   role: admin
