@@ -55,6 +55,38 @@
       end: "2026-12"
       topic: Co-built two 1/10-scale F1TENTH vehicles and implemented autonomous driving stack functions
 
+- name: Juyeong Park (박주영)
+  role: undergraduate
+  title: Undergraduate Researcher
+  school: KAIST
+  department: Mechanical Engineering
+  entry_year: "2024"
+  start: "2026-12"
+  end: ""
+  photo: Juyeong_Park.jpg
+  email: juyeong060206@kaist.ac.kr
+  keywords: [Vehicle Dynamics, Tire Modeling, System Identification]
+  research:
+    - start: "2026-12"
+      end: ""
+      topic: Data-driven tire modeling for 1/10-scale vehicles
+
+- name: Seungjae Bang (방승재)
+  role: undergraduate
+  title: Undergraduate Researcher
+  school: KAIST
+  department: Mechanical Engineering
+  entry_year: "2020"
+  start: "2026-12"
+  end: ""
+  photo: Seungjae_Bang.jpg
+  email: sjbang2001@kaist.ac.kr
+  keywords: [Eco-Driving, Reinforcement Learning, Optimal Control]
+  research:
+    - start: "2026-12"
+      end: ""
+      topic: Learning-based energy-efficient driving for 1/10-scale vehicles
+
 - name: Hee Nam Koo (구희남)
   role: admin
   title: 연구행정 담당 선생님
