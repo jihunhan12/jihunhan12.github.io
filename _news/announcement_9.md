@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-[Juyeong Park](/people/student/) and [Seungjae Bang](/people/student/) started Individual Study in the CUVIC Lab, and [Jiyun Jeon](/people/student/) and [Minki Son](/people/student/) started a team project in the KAIST Undergraduate Research Participation (URP) Program. Welcome!
+[Juyeong Park](/people/student/) and [Seungjae Bang](/people/student/) started Individual Study in the CUVIC Lab, and [JiYoon Jeon](/people/student/) and [Mingi Son](/people/student/) started a team project in the KAIST Undergraduate Research Participation (URP) Program. Welcome!
