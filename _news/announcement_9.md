@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Undergraduate Research for Winter 2026–2027"
-date: 2026-12-19 09:00:00-0400
+date: 2026-12-21 09:00:00-0400
 inline: true
 related_posts: false
 ---
