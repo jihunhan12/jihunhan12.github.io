@@ -7,6 +7,16 @@ nav: true
 nav_order: 9
 ---
 
+<div style="border:1px solid var(--global-theme-color);border-left:6px solid var(--global-theme-color);border-radius:6px;padding:14px 18px;margin-bottom:1.5rem;">
+<p style="margin:0 0 6px 0;font-size:1.15rem;font-weight:bold;">Open Positions <span style="font-weight:normal;font-size:0.85rem;color:var(--global-text-color-light);">(updated Dec 2026)</span></p>
+<ul style="margin:0;">
+<li><strong>M.S. student:</strong> 1 position for Fall 2027 admission</li>
+<li><strong>Ph.D. student:</strong> 1 position for Fall 2027 admission</li>
+<li><strong>Undergraduate researchers</strong> (Individual Study, URP, internship): open year-round</li>
+</ul>
+<p style="margin:8px 0 0 0;">모집 현황: 2027년 가을학기 석사과정 1명, 박사과정 1명, 학부 연구생 상시 모집</p>
+</div>
+
 > Start your journey with CUVIC!
 
 {% include figure.liquid loading="eager" path="assets/img/prospective_1.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
