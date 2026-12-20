@@ -94,7 +94,7 @@
       topic: Learning-based energy-efficient driving for 1/10-scale vehicles
       type: Individual Study
 
-- name: JiYoon Jeon (전지윤)
+- name: Jiyoon Jeon (전지윤)
   role: undergraduate
   title: Undergraduate Researcher
   school: KAIST
@@ -102,7 +102,7 @@
   entry_year: "2023"
   start: "2026-12"
   end: ""
-  photo: JiYoon_Jeon.jpg
+  photo: Jiyoon_Jeon.jpg
   email: delta0418@kaist.ac.kr
   keywords: [Mixed Reality, Teleoperated Driving, Human Driver Behavior]
   research:
@@ -125,7 +125,7 @@
     - start: "2026-12"
       end: ""
       topic: Path-tracking control of an autonomous lead vehicle on a 1/10-scale track
-      type: URP, with JiYoon Jeon
+      type: URP, with Jiyoon Jeon
 
 - name: Hee Nam Koo (구희남)
   role: admin
