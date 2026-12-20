@@ -17,7 +17,8 @@
               {{- site.last_name -}}
             {% endif %}
           {% else %}
-            {{- site.title -}}
+            <img class="kaist-logo kaist-logo-light" src="{{ '/assets/img/kaist_logo.png' | relative_url }}" alt="KAIST"><img class="kaist-logo kaist-logo-dark" src="{{ '/assets/img/kaist_logo_white.png' | relative_url }}" alt="KAIST">
+            CUVIC Lab
           {% endif %}
         </a>
       {% elsif site.enable_navbar_social %}
