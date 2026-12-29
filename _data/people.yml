@@ -1,6 +1,6 @@
 # 구성원 목록. Students / Staff / Alumni 페이지가 모두 이 파일을 읽습니다.
 #
-# role  : phd | master | undergraduate | postdoc | researcher | admin
+# role  : phd | integrated (석박사통합) | master | undergraduate | postdoc | researcher | admin
 # start : 랩에 들어온 달 "YYYY-MM" (학부생은 화면에 표시되지 않고 research의 기간이 표시됨)
 # end   : 랩을 떠난 달 "YYYY-MM". 비워 두면 현재 구성원.
 #         이 달이 지나면 다음 빌드부터 Alumni로 이동하고 사진, 이메일, 키워드는 표시되지 않음.
@@ -20,7 +20,7 @@
 
 - name: Seungwan Chung (정승완)
   role: master
-  title: Incoming M.S. Student
+  title: Graduate Researcher
   school: KAIST
   department: Mechanical Engineering
   start: "2027-03"
@@ -28,7 +28,8 @@
   photo: Seungwan_Chung.jpg
   email: eddie4579@gmail.com
   education:
-    - B.S. in Mechanical Engineering, Sejong University (2021 - 2026)
+    - M.S. in Mechanical Engineering, KAIST (Mar 2027 – Present)
+    - B.S. in Mechanical Engineering, Sejong University (2021 – 2026)
 
 - name: Seohee Lee (이서희)
   role: undergraduate

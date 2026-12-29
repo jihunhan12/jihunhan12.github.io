@@ -6,7 +6,7 @@ description: Graduate and Undergraduate Students
 # 내용은 _data/people.yml에서 수정
 sections:
   - title: Graduate Students
-    roles: [phd, master]
+    roles: [phd, integrated, master]
   - title: Undergraduate Students
     roles: [undergraduate]
 ---

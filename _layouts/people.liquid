@@ -12,13 +12,14 @@ layout: page
   <article>
     {% for section in page.sections %}
       {% assign heading_shown = false %}
+      {% for role in section.roles %}
       {% for person in site.data.people %}
         {% assign end_month = person.end | append: '' | slice: 0, 7 %}
         {% assign has_left = false %}
         {% if end_month != '' and end_month < this_month %}
           {% assign has_left = true %}
         {% endif %}
-        {% if section.roles contains person.role and has_left == wants_alumni %}
+        {% if person.role == role and has_left == wants_alumni %}
           {% unless heading_shown %}
             <h2>{{ section.title }}</h2>
             {% assign heading_shown = true %}
@@ -49,9 +50,9 @@ layout: page
               </div>
             </div>
             <div class="clearfix">
-              <h4><strong>{{ person.name }}</strong>{% if person.title %}, {{ person.title }}{% endif %}{% if period != '' and person.role != 'undergraduate' %} ({{ period }}){% endif %}</h4>
+              <h4><strong>{{ person.name }}</strong>{% if person.title %}, {{ person.title }}{% endif %}{% if period != '' and person.role != 'undergraduate' and person.role != 'master' and person.role != 'phd' and person.role != 'integrated' %} ({{ period }}){% endif %}</h4>
               {% if person.department %}
-                <p class="mb-2">{% if person.role == 'undergraduate' %}B.S. Student in {% endif %}{{ person.department }}, {{ person.school }}{% if entry_year != '' %} (entered {{ entry_year }}){% endif %}</p>
+                {% assign start_month = person.start | append: '' | slice: 0, 7 %}<p class="mb-2">{% if person.role == 'master' or person.role == 'phd' or person.role == 'integrated' %}{% if start_month > this_month %}Incoming {% endif %}{% endif %}{% case person.role %}{% when 'undergraduate' %}B.S. Student in {% when 'master' %}M.S. Student in {% when 'phd' %}Ph.D. Student in {% when 'integrated' %}Integrated M.S.–Ph.D. Student in {% endcase %}{{ person.department }}, {{ person.school }}{% if entry_year != '' %} (entered {{ entry_year }}){% endif %}</p>
               {% endif %}
               {% if person.keywords %}
                 <p class="mb-1"><strong>Research Interests</strong></p>
@@ -73,6 +74,7 @@ layout: page
             </div>
           {% endif %}
         {% endif %}
+      {% endfor %}
       {% endfor %}
     {% endfor %}
   </article>
