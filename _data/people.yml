@@ -18,6 +18,18 @@
 #
 # 이 저장소는 공개입니다. 나간 사람은 email과 photo 줄, 사진 파일도 함께 지워 주세요.
 
+- name: Seungwan Chung (정승완)
+  role: master
+  title: Incoming M.S. Student
+  school: KAIST
+  department: Mechanical Engineering
+  start: "2027-03"
+  end: ""
+  photo: Seungwan_Chung.jpg
+  email: eddie4579@gmail.com
+  education:
+    - B.S. in Mechanical Engineering, Sejong University (2021 - 2026)
+
 - name: Seohee Lee (이서희)
   role: undergraduate
   title: Undergraduate Researcher
@@ -126,6 +138,23 @@
       end: ""
       topic: Path-tracking control of an autonomous lead vehicle on a 1/10-scale track
       type: URP, with Jiyoon Jeon
+
+- name: Hyunwoo Chae (채현우)
+  role: undergraduate
+  title: Undergraduate Researcher
+  school: Hanyang University
+  department: Mechanical Engineering
+  entry_year: "2022"
+  start: "2027-01"
+  end: ""
+  photo: Hyunwoo_Chae.jpg
+  email: brian1311@hanyang.ac.kr
+  keywords: [Motion Planning, Human Driver Behavior, Obstacle Avoidance]
+  research:
+    - start: "2027-01"
+      end: ""
+      topic: Motion planning that reflects human driving styles for 1/10-scale vehicles
+      type: Internship
 
 - name: Hee Nam Koo (구희남)
   role: admin
