@@ -52,7 +52,7 @@ layout: page
             <div class="clearfix">
               <h4><strong>{{ person.name }}</strong>{% if person.title %}, {{ person.title }}{% endif %}{% if period != '' and person.role != 'undergraduate' and person.role != 'master' and person.role != 'phd' and person.role != 'integrated' %} ({{ period }}){% endif %}</h4>
               {% if person.department %}
-                {% assign start_month = person.start | append: '' | slice: 0, 7 %}<p class="mb-2">{% if person.role == 'master' or person.role == 'phd' or person.role == 'integrated' %}{% if start_month > this_month %}Incoming {% endif %}{% endif %}{% case person.role %}{% when 'undergraduate' %}B.S. Student in {% when 'master' %}M.S. Student in {% when 'phd' %}Ph.D. Student in {% when 'integrated' %}Integrated M.S.–Ph.D. Student in {% endcase %}{{ person.department }}, {{ person.school }}{% if entry_year != '' %} (entered {{ entry_year }}){% endif %}</p>
+                {% assign start_month = person.start | append: '' | slice: 0, 7 %}<p class="mb-2">{% if person.role == 'master' or person.role == 'phd' or person.role == 'integrated' %}{% if start_month > this_month %}Incoming {% endif %}{% endif %}{% case person.role %}{% when 'undergraduate' %}B.S. Student in {% when 'master' %}M.S. Student in {% when 'phd' %}Ph.D. Student in {% when 'integrated' %}Integrated M.S.–Ph.D. Student in {% endcase %}{{ person.department }}, {{ person.school }}</p>
               {% endif %}
               {% if person.keywords %}
                 <p class="mb-1"><strong>Research Interests</strong></p>
@@ -63,9 +63,12 @@ layout: page
                 </p>
               {% endif %}
               {% include person_research.liquid person=person %}
-              {% if person.education %}
+              {% assign bs_line = false %}
+              {% if person.role == 'undergraduate' and entry_year != '' and person.department %}{% assign bs_line = true %}{% endif %}
+              {% if person.education or bs_line %}
                 <p class="mb-1"><strong>Education</strong></p>
                 <ul>
+                  {% if bs_line %}<li>B.S. in {{ person.department }}, {{ person.school }} ({{ entry_year }} – Present)</li>{% endif %}
                   {% for degree in person.education %}
                     <li>{{ degree }}</li>
                   {% endfor %}
