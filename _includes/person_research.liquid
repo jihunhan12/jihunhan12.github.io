@@ -1,5 +1,8 @@
-{% if include.person.research %}
-  <p class="mb-1"><strong>{% if include.person.role == 'undergraduate' %}Undergraduate Research{% else %}Research{% endif %}</strong></p>
+{%- comment -%} Research list of one person. include.placeholder=true shows the heading with "To be determined" when the list is empty (current students). {%- endcomment -%}
+{% assign r_role = include.person.role %}
+{% if include.person.research or include.placeholder %}
+  <p class="mb-1"><strong>{% if r_role == 'undergraduate' %}Undergraduate Research{% elsif r_role == 'master' or r_role == 'phd' or r_role == 'integrated' %}Graduate Research{% else %}Research{% endif %}</strong></p>
+  {% if include.person.research %}
   <ul>
     {% for item in include.person.research %}
       <li>
@@ -8,4 +11,7 @@
       </li>
     {% endfor %}
   </ul>
+  {% else %}
+  <p class="text-muted">To be determined</p>
+  {% endif %}
 {% endif %}

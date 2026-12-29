@@ -54,15 +54,18 @@ layout: page
               {% if person.department %}
                 {% assign start_month = person.start | append: '' | slice: 0, 7 %}<p class="mb-2">{% if person.role == 'master' or person.role == 'phd' or person.role == 'integrated' %}{% if start_month > this_month %}Incoming {% endif %}{% endif %}{% case person.role %}{% when 'undergraduate' %}B.S. Student in {% when 'master' %}M.S. Student in {% when 'phd' %}Ph.D. Student in {% when 'integrated' %}Integrated M.S.–Ph.D. Student in {% endcase %}{{ person.department }}, {{ person.school }}</p>
               {% endif %}
-              {% if person.keywords %}
+              {% assign is_student = false %}
+              {% if person.role == 'undergraduate' or person.role == 'master' or person.role == 'phd' or person.role == 'integrated' %}{% assign is_student = true %}{% endif %}
+              {% if person.keywords or is_student %}
                 <p class="mb-1"><strong>Research Interests</strong></p>
-                <p>
+                {% unless person.keywords %}<p class="text-muted">To be determined</p>{% endunless %}
+                {% if person.keywords %}<p>
                   {% for keyword in person.keywords %}
                     <span style="display: inline-block; margin: 0 0.25rem 0.35rem 0; padding: 0.1rem 0.6rem; border: 1px solid var(--global-theme-color); border-radius: 1rem; color: var(--global-theme-color); font-size: 0.8rem;">{{ keyword }}</span>
                   {% endfor %}
-                </p>
+                </p>{% endif %}
               {% endif %}
-              {% include person_research.liquid person=person %}
+              {% include person_research.liquid person=person placeholder=is_student %}
               {% assign bs_line = false %}
               {% if person.role == 'undergraduate' and entry_year != '' and person.department %}{% assign bs_line = true %}{% endif %}
               {% if person.education or bs_line %}
