@@ -10,6 +10,8 @@ sections:
     roles: [phd, integrated, master]
   - title: Postdocs & Researchers
     roles: [postdoc, researcher]
+  - title: Research Interns
+    roles: [intern]
   - title: Undergraduate Researchers
     roles: [undergraduate]
 ---

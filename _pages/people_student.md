@@ -7,6 +7,8 @@ description: Graduate and Undergraduate Students
 sections:
   - title: Graduate Students
     roles: [phd, integrated, master]
+  - title: Research Interns
+    roles: [intern]
   - title: Undergraduate Students
     roles: [undergraduate]
 ---

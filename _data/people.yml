@@ -1,11 +1,12 @@
 # 구성원 목록. Students / Staff / Alumni 페이지가 모두 이 파일을 읽습니다.
 #
-# role  : phd | integrated (석박사통합) | master | undergraduate | postdoc | researcher | admin
+# role  : phd | integrated (석박사통합) | master | undergraduate | intern (학위를 마친 연구 인턴) | postdoc | researcher | admin
 # start : 랩에 들어온 달 "YYYY-MM" (학부생은 화면에 표시되지 않고 research의 기간이 표시됨)
 # end   : 랩을 떠난 달 "YYYY-MM". 비워 두면 현재 구성원.
 #         이 달이 지나면 다음 빌드부터 Alumni로 이동하고 사진, 이메일, 키워드는 표시되지 않음.
 #         (admin은 Alumni에 올리지 않고 목록에서만 빠짐)
 # school, department : 소속 학교와 학과 (영문)
+# degree : intern만. 가장 최근 학위 ("M.S.", "B.S."). 이름 아래 "M.S. in 학과, 학교"로 표시
 # entry_year : 학번 (학부생만). 입학 연도만 "YYYY". 전체 학번은 적지 않음
 # keywords   : 연구 관심 (Research Interests) 키워드 3개까지. 이미 쓰인 키워드를 먼저 사용
 # research   : 연구 목록. 최신 것을 위에. end를 비우면 "Present".
@@ -156,6 +157,26 @@
       end: ""
       topic: Motion planning that reflects human driving styles for 1/10-scale vehicles
       type: Internship
+
+- name: Seunghwa Pyo (표승화)
+  role: intern
+  title: Research Intern
+  school: KAIST
+  department: Industrial Design
+  degree: M.S.
+  start: "2027-01"
+  end: "2027-02"
+  photo: Seunghwa_Pyo.jpg
+  email: shpyo@kaist.ac.kr
+  keywords: [Driving Simulator, Physiological Sensing, Human Driver Behavior]
+  research:
+    - start: "2027-01"
+      end: "2027-02"
+      topic: Drivers' physiological responses to traffic situations in a driving simulator
+      type: Internship
+  education:
+    - M.S. in Industrial Design, KAIST (2024 – 2027)
+    - B.S. in Industrial Design, KAIST (2019 – 2024)
 
 - name: Hee Nam Koo (구희남)
   role: admin
